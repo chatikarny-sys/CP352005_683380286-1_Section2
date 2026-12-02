@@ -1,0 +1,21 @@
+3 Independent networks
+
+Network 1 
+2 PCs: PC0 and PC 1
+PC0:IP configuration
+IPv4 Address: 192.168.0.1 --> 32 bit เขียนขั้นด้วย . ทีละ 8 bits
+BINARY: 1100 0000 . 1010 1000 . 0000 0000 . 0000 0001
+Subnet Mask: 255.255.255.0
+BINARY: 1111 1111 1111 1111 1111 1111 0000 0000
+prefix: 192.168.01 / 24
+
+PC1: IP configuration
+IPv4: Address: 192.168.0.2 -> 192.186.0.2/24
+Subnet Mask: 255.255.255.0
+
+copper cross-over: สายไขว้(UTP->RJ-45)
+copper straight-through: สายตรง
+
+CLI PC Commands:
+1.Ipconfig
+2.ping
